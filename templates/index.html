@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shivam Studio</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+
+        <div class="logo">
+            📸 Shivam Studio
+        </div>
+
+        <ul>
+
+            <li><a href="#home">Home</a></li>
+
+            <li><a href="#gallery">Gallery</a></li>
+
+            <li><a href="#services">Services</a></li>
+
+            <li><a href="#packages">Packages</a></li>
+
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+
+    <section class="hero" id="home">
+
+        <div class="overlay">
+
+            <h1>Shivam Studio</h1>
+
+            <p>
+                Capturing Nature Cinematically 📸
+            </p>
+
+            <a href="#gallery" class="btn">
+                Explore Gallery
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Gallery -->
+
+    <section class="gallery" id="gallery">
+
+        <h2>Our Gallery</h2>
+
+        <div class="gallery-box">
+
+            <img src="{{ url_for('static', filename='images/bdy.jpg') }}">
+
+            <img src="{{ url_for('static', filename='images/caption.jpg') }}">
+
+            <img src="{{ url_for('static', filename='images/image4-1080x565.jpg') }}">
+
+            <img src="{{ url_for('static', filename='images/dfg.jpg') }}">
+
+            <img src="{{ url_for('static', filename='images/fjrhg.jpg') }}">
+
+            <img src="{{ url_for('static', filename='images/67741508602bab001da3244e.jpg') }}">
+
+            <img src="{{ url_for('static', filename='images/oksana-sid-01.jpg') }}">
+
+        
+
+
+        </div>
+
+    </section>
+
+
+    <!-- Services -->
+
+    <section class="services" id="services">
+
+        <h2>Our Services</h2>
+
+        <div class="service-box">
+
+            <div class="card">
+
+                <h3>Wedding Shoot</h3>
+
+                <p>
+                    Cinematic wedding photography and videography.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Nature Shoot</h3>
+
+                <p>
+                    Professional outdoor photography.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Drone Shoot</h3>
+
+                <p>
+                    4K cinematic aerial shots.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Editing Services</h3>
+
+                <p>
+                    Professional cinematic editing.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Packages -->
+
+    <section class="packages" id="packages">
+
+        <h2>Packages</h2>
+
+        <div class="package-box">
+
+            <div class="card">
+
+                <h3>Cinematic Portraits Package</h3>
+
+                <p>₹60,000</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>wedding Package</h3>
+
+                <p>₹90,000</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Baby Shoot Package</h3>
+
+                <p>₹30,000</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Birthday Package</h3>
+
+                <p>₹25,000</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>📍 Qadian</p>
+
+        <p>📞 9817862006</p>
+
+        <p>📧 shivamstudio.786@gmail.com</p>
+
+        <p>📷 Instagram: @shivamstudio.786</p>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h3>Shivam Studio</h3>
+
+        <p>© 2026 All Rights Reserved</p>
+
+    </footer>
+
+</body>
+</html>
